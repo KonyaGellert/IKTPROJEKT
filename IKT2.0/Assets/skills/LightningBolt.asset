@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba654853b50bb024ebaaebfc45d5f575, type: 3}
+  m_Name: LightningBolt
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillName: LightningBolt
+  icon: {fileID: 21300000, guid: 469235f13787aa243b346b5c659a569a, type: 3}
+  skillType: 0
+  descriptionLv1: "Egy gyors kis\xFCl\xE9st k\xFCld az ellens\xE9gre. Alapvet\u0151
+    vill\xE1mcsap\xE1s."
+  descriptionLv2: "K\xE9pes \xE1tugrani a k\xF6zeli ellens\xE9gekre is. A l\xE1ncvill\xE1m
+    hat\xE9konyabb."
+  descriptionLv3: "Er\u0151teljes vihart id\xE9z, amely t\xF6bb c\xE9lpontot is lecsap.
+    Hal\xE1los pontoss\xE1g"
+  descriptionLvOP: "ISTENI VILL\xC1MISTENI VILL\xC1M"
+  statsLv1:
+    damage: 25
+    speed: 15
+    size: 0.2
+    projectileCount: 1
+    effectChance: 0
+  statsLv2:
+    damage: 38
+    speed: 16
+    size: 0.25
+    projectileCount: 1
+    effectChance: 0
+  statsLv3:
+    damage: 52
+    speed: 18
+    size: 0.3
+    projectileCount: 2
+    effectChance: 0
+  statsLvOP:
+    damage: 100
+    speed: 20
+    size: 0.4
+    projectileCount: 3
+    effectChance: 0
+  projectilePrefab: {fileID: 3279217124336484292, guid: 78216f59e6e59f544ba6506b99bb50d1, type: 3}
+  fireRate: 2
+  auraRadius: 2
+  auraDamageInterval: 0.5
